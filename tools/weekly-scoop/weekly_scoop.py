@@ -9,18 +9,15 @@ Run from the site repo:
   python3 tools/weekly-scoop/weekly_scoop.py plan
   python3 tools/weekly-scoop/weekly_scoop.py run
 
-Drawing uses the xAI image edit API so the reference pages stay in the
-picture. Put the key in tools/weekly-scoop/.env as XAI_API_KEY=...
-That file is not committed.
+On Friday this writes the issue script. The comic is drawn in Cursor
+from that script and the reference pages, then published. No API key.
 """
 
 from __future__ import annotations
 
 import argparse
-import base64
 import html
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -36,7 +33,6 @@ ROOT = Path(__file__).resolve().parents[2]
 TOOL = Path(__file__).resolve().parent
 LEDGER_PATH = TOOL / "ledger.json"
 STYLE_PATH = TOOL / "style_lock.txt"
-ENV_PATH = TOOL / ".env"
 BUILD = TOOL / "build"
 ISSUES = TOOL / "issues"
 LOGS = TOOL / "logs"
@@ -49,7 +45,6 @@ REFERENCES = [
 SITE_INDEX = ROOT / "index.html"
 SCOOP_INDEX = SCOOP / "index.html"
 PDF_NAME = "Max-and-Friends-The-Weekly-Scoop.pdf"
-MODEL = os.environ.get("XAI_IMAGE_MODEL", "grok-imagine-image-2.0")
 
 FEEDS = [
     ("Google News", "https://news.google.com/rss?hl=en-AU&gl=AU&ceid=AU:en"),
@@ -85,17 +80,6 @@ def log(message: str) -> None:
     print(line, flush=True)
     with (LOGS / "weekly-scoop.log").open("a", encoding="utf-8") as handle:
         handle.write(line + "\n")
-
-
-def load_env() -> None:
-    if not ENV_PATH.exists():
-        return
-    for raw in ENV_PATH.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        key, value = line.split("=", 1)
-        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
 def load_ledger() -> dict:
@@ -525,73 +509,14 @@ def prompt_for(issue: dict, spec: dict) -> str:
     return style_text() + "\n\nDRAW THIS PAGE.\n" + body
 
 
-def data_uri(path: Path) -> str:
-    encoded = base64.b64encode(path.read_bytes()).decode("ascii")
-    return f"data:image/jpeg;base64,{encoded}"
-
-
-def xai_edit(prompt: str, out: Path) -> None:
-    key = os.environ.get("XAI_API_KEY", "").strip()
-    if not key:
-        raise SystemExit(
-            "XAI_API_KEY is missing. Add it to tools/weekly-scoop/.env and run again. "
-            "The key stays on this Mac and is not committed."
-        )
-    body = {
-        "model": MODEL,
-        "prompt": prompt,
-        "images": [{"type": "image_url", "url": data_uri(path)} for path in REFERENCES],
-        "aspect_ratio": "1:1",
-        "response_format": "b64_json",
-        "quality": "medium",
-    }
-    request = urllib.request.Request(
-        "https://api.x.ai/v1/images/edits",
-        data=json.dumps(body).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {key}",
-            "Content-Type": "application/json",
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=180) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as error:
-        detail = error.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"image API {error.code}: {detail}") from error
-    item = (payload.get("data") or [None])[0] or {}
-    if item.get("b64_json"):
-        out.write_bytes(base64.b64decode(item["b64_json"]))
-        return
-    url = item.get("url")
-    if not url:
-        raise RuntimeError("image API returned no image")
-    out.write_bytes(fetch(url))
-
-
-def render(issue: dict, staging: Path, force: bool) -> None:
+def prepare_issue(issue: dict, staging: Path) -> None:
     staging.mkdir(parents=True, exist_ok=True)
-    specs = [issue["cover"], *issue["pages"]]
-    for spec in specs:
-        target = staging / spec["file"]
-        if target.exists() and target.stat().st_size > 20_000 and not force:
-            log(f"keep {spec['file']}")
-            continue
-        prompt = prompt_for(issue, spec)
-        last_error = None
-        for attempt in range(1, 4):
-            try:
-                log(f"draw {spec['file']} attempt {attempt}")
-                xai_edit(prompt, target)
-                break
-            except (RuntimeError, urllib.error.URLError, TimeoutError, OSError) as error:
-                last_error = error
-                log(f"draw failed {spec['file']}: {error}")
-        else:
-            raise SystemExit(f"could not draw {spec['file']}: {last_error}")
-        if target.stat().st_size < 20_000:
-            raise SystemExit(f"{spec['file']} is too small to publish")
+    prompts = staging / "prompts"
+    prompts.mkdir(exist_ok=True)
+    for spec in [issue["cover"], *issue["pages"]]:
+        (prompts / f"{spec['file']}.txt").write_text(prompt_for(issue, spec), encoding="utf-8")
+    (staging / "issue.json").write_text(json.dumps(issue, indent=2) + "\n", encoding="utf-8")
+    log(f"prepared {staging}")
 
 
 def make_thumbs_and_pdf(staging: Path) -> None:
@@ -736,16 +661,23 @@ def command_plan(day: date) -> None:
         print(f"  {story['summary']}")
 
 
-def command_run(day: date, force: bool) -> None:
-    load_env()
+def command_prepare(day: date, force: bool) -> None:
     if already_published(day) and not force:
         log(f"{label_for(day)} is already in the ledger")
         return
     issue = make_issue(day)
     for story in issue["stories"]:
         log(f"story {story['mode']}: {story['title']}")
+    prepare_issue(issue, BUILD / day.isoformat())
+
+
+def command_publish(day: date) -> None:
     staging = BUILD / day.isoformat()
-    render(issue, staging, force)
+    names = ["00-cover.jpg", *[f"{number:02d}.jpg" for number in range(1, 31)]]
+    missing = [name for name in names if not (staging / name).exists()]
+    if missing:
+        raise SystemExit(f"missing drawings: {', '.join(missing)}")
+    issue = json.loads((staging / "issue.json").read_text(encoding="utf-8"))
     make_thumbs_and_pdf(staging)
     publish_files(staging)
     update_reader(issue)
@@ -755,7 +687,7 @@ def command_run(day: date, force: bool) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Friday Max & Friends Weekly Scoop")
-    parser.add_argument("command", choices=["plan", "run"])
+    parser.add_argument("command", choices=["plan", "prepare", "publish", "run"])
     parser.add_argument("--date", help="Issue Friday as YYYY-MM-DD")
     parser.add_argument("--force", action="store_true", help="Redraw and replace an issue already published")
     args = parser.parse_args()
@@ -769,8 +701,10 @@ def main() -> None:
         raise SystemExit(f"{day.isoformat()} is not a Friday")
     if args.command == "plan":
         command_plan(day)
+    elif args.command == "publish":
+        command_publish(day)
     else:
-        command_run(day, args.force)
+        command_prepare(day, args.force)
 
 
 if __name__ == "__main__":
