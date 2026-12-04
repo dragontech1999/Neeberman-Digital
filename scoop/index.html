@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max &amp; Friends News — The Weekly Scoop · Neeberman Digital</title>
+<meta name="description" content="Max &amp; Friends News. The Weekly Scoop for Friday 4 December 2026: a 30-page explainer comic on El Niño, digital locks, AI chips, a map of two billion stars, and flu season.">
+<meta property="og:title" content="Max &amp; Friends News — The Weekly Scoop">
+<meta property="og:description" content="Friday 4 December 2026. Real news, told simply at the Bush Café.">
+<meta property="og:image" content="https://www.neebermandigital.com/scoop/pages/00-cover.jpg">
+<meta property="og:url" content="https://www.neebermandigital.com/scoop/">
+<link rel="canonical" href="https://www.neebermandigital.com/scoop/">
+<meta name="theme-color" content="#1c140c">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c140c;
+    --paper: #fbf3e2;
+    --yellow: #ffd60a;
+    --red: #e23b32;
+    --muted: #6d6256;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; color: var(--ink); background:
+      radial-gradient(circle at top, #fff8ea, var(--paper) 42%);
+    font: 17px/1.5 "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  .top {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 18px; background: var(--ink); color: var(--paper);
+  }
+  .top a.back {
+    flex: none; color: var(--yellow); text-decoration: none;
+    font-family: Bungee, sans-serif; font-size: 13px;
+  }
+  .top h1 {
+    margin: 0; font-family: Bungee, sans-serif; font-weight: 400; font-size: clamp(16px, 2.4vw, 22px);
+    line-height: 1.1;
+  }
+  .top h1 span { display: block; font-family: "Permanent Marker", cursive; color: var(--yellow); font-size: 14px; }
+  .pager { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .pager button {
+    font-family: Bungee, sans-serif; font-weight: 400; font-size: 13px;
+    background: var(--yellow); color: var(--ink); border: 0; border-radius: 999px;
+    padding: 8px 12px; cursor: pointer;
+  }
+  .pager button:disabled { opacity: .35; cursor: default; }
+  .count { font-family: Bungee, sans-serif; font-size: 13px; color: var(--yellow); white-space: nowrap; min-width: 7.5em; text-align: center; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 22px 16px 64px; }
+  .lede { margin: 0 0 18px; }
+  .lede p { margin: 8px 0 0; color: var(--muted); }
+  .chapters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+  .chapters button, .controls button, .pdf {
+    font: 700 14px/1 "Space Grotesk", sans-serif; cursor: pointer;
+    border: 3px solid var(--ink); background: #fff; color: var(--ink);
+    border-radius: 999px; padding: 8px 12px;
+  }
+  .chapters button[aria-current="true"] { background: var(--yellow); }
+  .stage {
+    background: #fff; border: 4px solid var(--ink); border-radius: 12px;
+    box-shadow: 8px 8px 0 var(--yellow); overflow: hidden;
+  }
+  .frame { position: relative; background: #111; min-height: 240px; }
+  .frame img { width: 100%; height: auto; margin: 0 auto; }
+  .hit {
+    position: absolute; top: 0; bottom: 0; width: 22%; border: 0; background: transparent;
+    color: #fff; font-family: Bungee, sans-serif; font-size: 28px; cursor: pointer; opacity: 0;
+  }
+  .hit:focus, .frame:hover .hit { opacity: .85; }
+  .hit.prev { left: 0; background: linear-gradient(90deg, rgba(0,0,0,.35), transparent); }
+  .hit.next { right: 0; background: linear-gradient(270deg, rgba(0,0,0,.35), transparent); }
+  .thumbs {
+    display: flex; gap: 8px; overflow-x: auto; padding: 12px 4px 4px;
+    scroll-snap-type: x proximity;
+  }
+  .thumbs button {
+    flex: none; width: 72px; padding: 0; border: 3px solid transparent; border-radius: 6px;
+    background: none; cursor: pointer; scroll-snap-align: center;
+  }
+  .thumbs button[aria-current="true"] { border-color: var(--red); }
+  .thumbs img { width: 72px; height: 72px; object-fit: cover; border-radius: 3px; }
+  .download { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .pdf {
+    display: inline-block; text-decoration: none; background: var(--red); color: #fff;
+    font-family: Bungee, sans-serif; font-weight: 400;
+  }
+  .note { color: var(--muted); font-size: 15px; margin: 18px 0 0; }
+  .note a { color: var(--ink); }
+  @media (max-width: 640px) {
+    .hit { width: 18%; opacity: 0; }
+    .top { gap: 8px; padding: 10px 12px; }
+    .top h1 span, .top h1 { font-size: 13px; }
+    .top h1 span { display: none; }
+    .pager button { padding: 8px 8px; font-size: 11px; }
+    .count { min-width: 4.5em; font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="../">← Games</a>
+  <h1>Max &amp; Friends News<span>The Weekly Scoop</span></h1>
+  <div class="pager">
+    <button type="button" id="prev">Previous</button>
+    <div class="count" id="count" aria-live="polite">Cover</div>
+    <button type="button" id="next">Next</button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="lede">
+    <p class="issue" style="font-family:'Permanent Marker',cursive;font-size:20px;margin:0">Friday 4 December 2026</p>
+    <p>A 30-page explainer from the Bush Café. Real news, told simply. The flu pages are public-health context, not a diagnosis.</p>
+  </div>
+  <div class="chapters" id="chapters"></div>
+  <div class="stage">
+    <div class="frame">
+      <img id="page" src="pages/00-cover.jpg" alt="Max and Friends cover for Friday 4 December 2026">
+      <button class="hit prev" type="button" id="hit-prev" aria-label="Previous page">‹</button>
+      <button class="hit next" type="button" id="hit-next" aria-label="Next page">›</button>
+    </div>
+  </div>
+  <div class="thumbs" id="thumbs"></div>
+  <div class="download">
+    <a class="pdf" href="Max-and-Friends-The-Weekly-Scoop-4-Dec-2026.pdf" download>Download the PDF</a>
+  </div>
+  <p class="note">Neeberman Digital · <a href="mailto:neebermandigital@gmail.com">neebermandigital@gmail.com</a> · <a href="https://www.neebermandigital.com/">www.neebermandigital.com</a></p>
+</main>
+<noscript>
+  <p style="max-width:920px;margin:20px auto;padding:0 16px">Page turning needs JavaScript. The full issue is in the PDF on this page.</p>
+</noscript>
+<script>
+const pages = [
+  ["pages/00-cover.jpg", "Cover", "Max and Friends cover for Friday 4 December 2026"],
+  ["pages/01.jpg", "Page 1", "Max tells the crew this El Niño is the strongest ever measured"],
+  ["pages/02.jpg", "Page 2", "One hot November is not the whole climate story"],
+  ["pages/03.jpg", "Page 3", "Floods in some places, drought or fire in others"],
+  ["pages/04.jpg", "Page 4", "How communities get ready for a long El Niño"],
+  ["pages/05.jpg", "Page 5", "Weather chapter close, and a tease of the locks story"],
+  ["pages/06.jpg", "Page 6", "Big tech asks for stronger locks on private data"],
+  ["pages/07.jpg", "Page 7", "New locks are a heads-up, not a break-in today"],
+  ["pages/08.jpg", "Page 8", "Prices moved because the mood changed"],
+  ["pages/09.jpg", "Page 9", "Everyday lock habits for this week"],
+  ["pages/10.jpg", "Page 10", "Digital locks chapter close"],
+  ["pages/11.jpg", "Page 11", "A chip company boss answers the Senate"],
+  ["pages/12.jpg", "Page 12", "What an AI chip actually does"],
+  ["pages/13.jpg", "Page 13", "The hearing line about computers being smuggled"],
+  ["pages/14.jpg", "Page 14", "Why countries write rules for powerful chips"],
+  ["pages/15.jpg", "Page 15", "AI chips chapter close"],
+  ["pages/16.jpg", "Page 16", "Gaia shares a map of about two billion stars"],
+  ["pages/17.jpg", "Page 17", "The map also found quiet, far-away black holes"],
+  ["pages/18.jpg", "Page 18", "Companies plan AI computers in orbit"],
+  ["pages/19.jpg", "Page 19", "Amazon books rocket launches for satellite internet"],
+  ["pages/20.jpg", "Page 20", "Space chapter close"],
+  ["pages/21.jpg", "Page 21", "Flu hospital numbers in England are high for December"],
+  ["pages/22.jpg", "Page 22", "What flu often feels like, and why a comic is not a diagnosis"],
+  ["pages/23.jpg", "Page 23", "How crowded indoor parties can spread flu"],
+  ["pages/24.jpg", "Page 24", "Steady habits before Christmas"],
+  ["pages/25.jpg", "Page 25", "Flu chapter close"],
+  ["pages/26.jpg", "Page 26", "The crew adds up the five Friday stories"],
+  ["pages/27.jpg", "Page 27", "The big picture: shared systems need care and clear rules"],
+  ["pages/28.jpg", "Page 28", "A small weekend plan"],
+  ["pages/29.jpg", "Page 29", "Myths and facts from the week"],
+  ["pages/30.jpg", "Page 30", "Max and the crew say see you next scoop"]
+];
+const chapters = [
+  [0, "Cover"],
+  [1, "El Niño"],
+  [6, "Digital locks"],
+  [11, "AI chips"],
+  [16, "Two billion stars"],
+  [21, "Flu season"],
+  [26, "Friday close"]
+];
+const img = document.getElementById("page");
+const count = document.getElementById("count");
+const prev = document.getElementById("prev");
+const next = document.getElementById("next");
+const thumbs = document.getElementById("thumbs");
+const chapterBox = document.getElementById("chapters");
+let index = 0;
+
+chapters.forEach(([n, name]) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = name;
+  b.dataset.page = n;
+  b.addEventListener("click", () => show(n));
+  chapterBox.appendChild(b);
+});
+pages.forEach((p, n) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = `<img src="thumbs/${p[0].split("/").pop()}" alt="">`;
+  b.setAttribute("aria-label", p[1]);
+  b.addEventListener("click", () => show(n));
+  thumbs.appendChild(b);
+});
+
+function preload(n) {
+  if (n < 0 || n >= pages.length) return;
+  const pic = new Image();
+  pic.src = pages[n][0];
+}
+function show(n) {
+  index = Math.max(0, Math.min(pages.length - 1, n));
+  const page = pages[index];
+  img.src = page[0];
+  img.alt = page[2];
+  count.textContent = index === 0 ? "Cover" : `Page ${index} of 30`;
+  prev.disabled = document.getElementById("hit-prev").disabled = index === 0;
+  next.disabled = document.getElementById("hit-next").disabled = index === pages.length - 1;
+  document.querySelectorAll("#chapters button").forEach(b => {
+    const start = Number(b.dataset.page);
+    const nextStart = chapters.find(c => c[0] > start);
+    const end = nextStart ? nextStart[0] : pages.length;
+    b.setAttribute("aria-current", index >= start && index < end);
+  });
+  const thumb = thumbs.children[index];
+  document.querySelectorAll("#thumbs button").forEach((b, i) => b.setAttribute("aria-current", i === index));
+  thumbs.scrollTo({ left: thumb.offsetLeft - (thumbs.clientWidth - thumb.clientWidth) / 2, behavior: "smooth" });
+  history.replaceState(null, "", index === 0 ? location.pathname : "#" + index);
+  preload(index + 1);
+  preload(index - 1);
+}
+prev.addEventListener("click", () => show(index - 1));
+next.addEventListener("click", () => show(index + 1));
+document.getElementById("hit-prev").addEventListener("click", () => show(index - 1));
+document.getElementById("hit-next").addEventListener("click", () => show(index + 1));
+document.addEventListener("keydown", e => {
+  if (e.key === "ArrowLeft") show(index - 1);
+  if (e.key === "ArrowRight") show(index + 1);
+});
+let touchX = null;
+img.addEventListener("touchstart", e => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+img.addEventListener("touchend", e => {
+  if (touchX == null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 40) show(index + (dx < 0 ? 1 : -1));
+  touchX = null;
+}, { passive: true });
+const start = Number((location.hash || "").replace("#", ""));
+show(Number.isFinite(start) ? start : 0);
+</script>
+</body>
+</html>
