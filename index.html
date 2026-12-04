@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Neeberman Digital — Indie games & apps</title>
-<meta name="description" content="Neeberman Digital makes indie Android games and apps. Free games, no ads, made with care. Out now: Pawjong, Explojong, Road Rage, Skull Splode, WhoGave and AirFry+. Wet paint: Ovi, Fieldspeak, EVP Bench, Virgil, PewPew! and Alex Is Gone.">
+<meta name="description" content="Neeberman Digital makes indie Android games and apps. Free games, no ads, made with care. Out now: Pawjong, Explojong, Road Rage, Skull Splode, WhoGave, AirFry+, Fieldspeak, Virgil, EVP Bench and Alex Is Gone. Wet paint: Ovi and PewPew!.">
 <meta property="og:title" content="Neeberman Digital — Indie games & apps">
 <meta property="og:description" content="Free games. No ads. Made with care.">
 <meta property="og:image" content="https://www.neebermandigital.com/assets/og-cover.jpg">
@@ -31,7 +31,11 @@
         {"@type": "ListItem", "position": 3, "url": "https://play.google.com/store/apps/details?id=com.skullsplode.app", "name": "Skull Splode"},
         {"@type": "ListItem", "position": 4, "url": "https://play.google.com/store/apps/details?id=com.whogave.app", "name": "WhoGave"},
         {"@type": "ListItem", "position": 5, "url": "https://play.google.com/store/apps/details?id=com.gerhardneeb.airfryplus", "name": "AirFry+"},
-        {"@type": "ListItem", "position": 6, "url": "https://play.google.com/store/apps/details?id=com.roadragesmash.app", "name": "Road Rage"}
+        {"@type": "ListItem", "position": 6, "url": "https://play.google.com/store/apps/details?id=com.roadragesmash.app", "name": "Road Rage"},
+        {"@type": "ListItem", "position": 7, "url": "https://play.google.com/store/apps/details?id=com.fieldspeak.app", "name": "Fieldspeak"},
+        {"@type": "ListItem", "position": 8, "url": "https://play.google.com/store/apps/details?id=com.virgil.app", "name": "Virgil"},
+        {"@type": "ListItem", "position": 9, "url": "https://play.google.com/store/apps/details?id=com.evpbench.app", "name": "EVP Bench"},
+        {"@type": "ListItem", "position": 10, "url": "https://play.google.com/store/apps/details?id=com.alexisgone.app", "name": "Alex Is Gone"}
       ]
     }
   ]
@@ -238,6 +242,8 @@
   }
   .phone.small { width: 170px; transform: rotate(5deg) translateY(10px); box-shadow: 0 0 0 3px var(--c2), 8px 10px 0 rgba(0,0,0,.6); }
   .phone video, .phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .phone.fit { background: #1c2114; }
+  .phone.fit img { object-fit: contain; }
   .slides img { opacity: 0; transition: opacity .7s; }
   .slides img.on { opacity: 1; }
   .screen-wide {
@@ -605,6 +611,100 @@
         </div>
       </article>
 
+      <article class="card" id="fieldspeak">
+        <div class="media">
+          <div class="phone fit">
+            <img class="on" src="assets/fieldspeak/poster.jpg" alt="Fieldspeak meter reading a word from the magnetic field">
+          </div>
+        </div>
+        <div class="info">
+          <div class="head">
+            <img class="icon" src="assets/fieldspeak/icon.svg" alt="">
+            <div><h3>Fieldspeak</h3><div class="tags"><span class="tag">Field meter</span><span class="tag">Dictionary</span></div></div>
+          </div>
+          <p class="desc">A magnetic-field dictionary. Hold the phone still and a change in the field points at one entry in a fixed table, with a live spectrogram beside the word. It reads the environment. It does not write a message. Free, with no ads.</p>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.fieldspeak.app">▶ Google Play</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="vigil">
+        <div class="media">
+          <div class="phone slides">
+            <img class="on" src="assets/vigil/1.jpg" alt="Virgil field kit home">
+            <img src="assets/vigil/2.jpg" alt="" loading="lazy">
+            <img src="assets/vigil/3.jpg" alt="" loading="lazy">
+            <img src="assets/vigil/4.jpg" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="info">
+          <div class="head">
+            <img class="icon" src="assets/vigil/icon.svg" alt="">
+            <div><h3>Virgil</h3><div class="tags"><span class="tag">Field kit</span><span class="tag">Sensors</span></div></div>
+          </div>
+          <p class="desc">A field kit for one session: recorder, spirit box, evidence camera, light, proximity, knocks and a data log. When the session is done, the case exports as one zip the EVP Bench can open. Free, with no ads. A reading is a sensor mark, not a message.</p>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.virgil.app">▶ Google Play</a>
+            <a class="small-link" href="https://docs.google.com/document/d/e/2PACX-1vQf7acaLCrOPlU5OajGOYqrh4yAxkot-_lfdbyfBaxGqfjf-fEpI5Tiipqd92M63AMR547NeU2hzIKf/pub">Privacy policy</a>
+          </div>
+          <div class="shots">
+            <button><img src="assets/vigil/1.jpg" alt="Virgil field kit home" loading="lazy"></button>
+            <button><img src="assets/vigil/2.jpg" alt="Virgil recorder" loading="lazy"></button>
+            <button><img src="assets/vigil/3.jpg" alt="Virgil spirit box sweep" loading="lazy"></button>
+            <button><img src="assets/vigil/4.jpg" alt="Virgil knocks" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card wide" id="evpbench">
+        <div class="media">
+          <div class="screen-wide slides" style="aspect-ratio:16/9">
+            <img class="on" src="assets/evpbench/1.jpg" alt="EVP Bench live spectrogram">
+            <img src="assets/evpbench/2.jpg" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="info">
+          <div class="head">
+            <img class="icon" src="assets/evpbench/icon.svg" alt="">
+            <div><h3>EVP Bench</h3><div class="tags"><span class="tag">Audio</span><span class="tag">USD $1.99</span></div></div>
+          </div>
+          <p class="desc">A bench for listening. Open a Virgil case or a wav, scrub the spectrogram, loop a moment and mark what you hear. The bench keeps the sound as sound. It never turns noise into words. USD $1.99. No ads.</p>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.evpbench.app">▶ Google Play</a>
+            <a class="small-link" href="evpbench/privacy.html">Privacy policy</a>
+          </div>
+          <div class="shots land">
+            <button><img src="assets/evpbench/1.jpg" alt="EVP Bench live spectrogram" loading="lazy"></button>
+            <button><img src="assets/evpbench/2.jpg" alt="EVP Bench playback of a recording" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card wide" id="alexisgone">
+        <div class="media">
+          <div class="screen-wide"><span class="rec">GAMEPLAY</span><video data-src="assets/alexisgone/gameplay.mp4" poster="assets/alexisgone/gameplay-poster.jpg" muted loop playsinline preload="none"></video></div>
+        </div>
+        <div class="info">
+          <div class="head">
+            <img class="icon" src="assets/alexisgone/icon.png" alt="">
+            <div><h3>Alex Is Gone</h3><div class="tags"><span class="tag">Platformer</span><span class="tag">Gothic</span></div></div>
+          </div>
+          <p class="desc">When the blood moon rose, Alex was gone, dragged into the Cursed Kingdom by the Puppet King. Punch your way home in this gothic side-scrolling platformer. Smash item blocks, collect souls, and descend deeper level by level. Free, with no ads.</p>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.alexisgone.app">▶ Google Play</a>
+            <a class="small-link" href="alexisgone/privacy.html">Privacy policy</a>
+          </div>
+          <div class="shots land">
+            <button><img src="assets/alexisgone/1.jpg" alt="Alex Is Gone title screen" loading="lazy"></button>
+            <button><img src="assets/alexisgone/2.jpg" alt="Alex Is Gone intro" loading="lazy"></button>
+            <button><img src="assets/alexisgone/3.jpg" alt="Alex Is Gone gameplay" loading="lazy"></button>
+            <button><img src="assets/alexisgone/4.jpg" alt="Alex Is Gone item blocks and souls" loading="lazy"></button>
+            <button><img src="assets/alexisgone/5.jpg" alt="Alex Is Gone descent" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
       <div class="playwall">
         <a class="btn" href="https://play.google.com/store/apps/dev?id=7870936501058079324">All our apps on Google Play →</a>
       </div>
@@ -622,30 +722,6 @@
             <div><h3>Ovi</h3><div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Word box</span></div></div>
           </div>
           <p>A pocket word box. The phone's own sensors pick one entry from a fixed word list: dictionary, phonetic, yes or no, motion, proximity and more. The same reading always lands on the same word.</p>
-        </article>
-
-        <article class="paint" id="fieldspeak">
-          <div class="head">
-            <img class="icon" src="assets/fieldspeak/icon.svg" alt="">
-            <div><h3>Fieldspeak</h3><div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Field meter</span></div></div>
-          </div>
-          <p>A magnetic-field dictionary. Hold the phone still and a change in the field points at one entry in a fixed table, with a live spectrogram beside the word. It reads the environment. It does not write a message.</p>
-        </article>
-
-        <article class="paint" id="evpbench">
-          <div class="head">
-            <img class="icon" src="assets/evpbench/icon.svg" alt="">
-            <div><h3>EVP Bench</h3><div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Audio</span></div></div>
-          </div>
-          <p>A bench for listening. Open a Virgil case or a wav, scrub the spectrogram, loop a moment and mark what you hear. The bench keeps the sound as sound. It never turns noise into words. USD $1.99. No ads. <a href="evpbench/privacy.html">Privacy policy</a></p>
-        </article>
-
-        <article class="paint" id="vigil">
-          <div class="head">
-            <img class="icon" src="assets/vigil/icon.svg" alt="">
-            <div><h3>Virgil</h3><div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Field kit</span></div></div>
-          </div>
-          <p>A field kit for one session: recorder, spirit box, evidence camera, light, proximity, knocks and a data log. When the session is done, the case exports as one zip the EVP Bench can open.</p>
         </article>
       </div>
 
@@ -673,26 +749,6 @@
           </div>
         </div>
       </article>
-
-      <article class="card wide" id="alexisgone">
-        <div class="media">
-          <div class="screen-wide"><span class="rec">GAMEPLAY</span><video data-src="assets/alexisgone/gameplay.mp4" poster="assets/alexisgone/gameplay-poster.jpg" muted loop playsinline preload="none"></video></div>
-        </div>
-        <div class="info">
-          <div class="head">
-            <img class="icon" src="assets/alexisgone/icon.png" alt="">
-            <div><h3>Alex Is Gone</h3><div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Platformer</span></div></div>
-          </div>
-          <p class="desc">When the blood moon rose, Alex was gone, dragged into the Cursed Kingdom by the Puppet King. Punch your way home in this gothic side-scrolling platformer. Smash item blocks, collect souls, and descend deeper level by level.</p>
-          <div class="shots land">
-            <button><img src="assets/alexisgone/1.jpg" alt="Alex Is Gone title screen" loading="lazy"></button>
-            <button><img src="assets/alexisgone/2.jpg" alt="Alex Is Gone intro" loading="lazy"></button>
-            <button><img src="assets/alexisgone/3.jpg" alt="Alex Is Gone gameplay" loading="lazy"></button>
-            <button><img src="assets/alexisgone/4.jpg" alt="Alex Is Gone item blocks and souls" loading="lazy"></button>
-            <button><img src="assets/alexisgone/5.jpg" alt="Alex Is Gone descent" loading="lazy"></button>
-          </div>
-        </div>
-      </article>
     </div>
   </section>
 
@@ -700,7 +756,7 @@
     <div class="wrap">
       <div class="about">
         <h2>Tip the next app</h2>
-        <p>The apps are free, with no ads. A tip is optional support for making the next one. It is a payment to Neeberman Digital, a commercial studio (ABN 73 868 714 099). It is not a charity gift and it is not tax-deductible. Nothing in the apps is unlocked.</p>
+        <p>The games are free, with no ads. EVP Bench is the one paid app, at USD $1.99, and it has no ads either. A tip is optional support for making the next one. It is a payment to Neeberman Digital, a commercial studio (ABN 73 868 714 099). It is not a charity gift and it is not tax-deductible. Nothing in the apps is unlocked.</p>
         <div class="contact">
           <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=5YN8K2JNEG29C">Tip via PayPal</a>
         </div>
