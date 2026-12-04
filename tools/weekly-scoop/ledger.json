@@ -1,0 +1,30 @@
+{
+  "issues": [
+    {
+      "date": "2026-12-04",
+      "label": "Friday 4 December 2026",
+      "stories": [
+        {
+          "title": "Record El Niño and a hot November",
+          "keywords": ["el", "nino", "november"]
+        },
+        {
+          "title": "Tech firms ask for stronger data locks",
+          "keywords": ["encryption", "quantum", "openai", "anthropic"]
+        },
+        {
+          "title": "Senate hearing on powerful AI chips",
+          "keywords": ["nvidia", "huang", "senate"]
+        },
+        {
+          "title": "Gaia star map and satellite internet",
+          "keywords": ["gaia", "stars", "satellite"]
+        },
+        {
+          "title": "Early flu season in England",
+          "keywords": ["flu", "england"]
+        }
+      ]
+    }
+  ]
+}
