@@ -5,24 +5,90 @@
       "label": "Friday 4 December 2026",
       "stories": [
         {
-          "title": "Record El Niño and a hot November",
-          "keywords": ["el", "nino", "november"]
+          "title": "Record El Ni\u00f1o and a hot November",
+          "keywords": [
+            "el",
+            "nino",
+            "november"
+          ]
         },
         {
           "title": "Tech firms ask for stronger data locks",
-          "keywords": ["encryption", "quantum", "openai", "anthropic"]
+          "keywords": [
+            "encryption",
+            "quantum",
+            "openai",
+            "anthropic"
+          ]
         },
         {
           "title": "Senate hearing on powerful AI chips",
-          "keywords": ["nvidia", "huang", "senate"]
+          "keywords": [
+            "nvidia",
+            "huang",
+            "senate"
+          ]
         },
         {
           "title": "Gaia star map and satellite internet",
-          "keywords": ["gaia", "stars", "satellite"]
+          "keywords": [
+            "gaia",
+            "stars",
+            "satellite"
+          ]
         },
         {
           "title": "Early flu season in England",
-          "keywords": ["flu", "england"]
+          "keywords": [
+            "flu",
+            "england"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Friday 11 December 2026",
+      "stories": [
+        {
+          "title": "Australian data breaches at Woolworths and Australia Post",
+          "keywords": [
+            "woolworths",
+            "breach",
+            "post"
+          ]
+        },
+        {
+          "title": "Mid-year budget freezes NDIS plans for a year",
+          "keywords": [
+            "budget",
+            "ndis",
+            "chalmers"
+          ]
+        },
+        {
+          "title": "Cyclone Kaani makes a rare Maldives landfall",
+          "keywords": [
+            "cyclone",
+            "kaani",
+            "maldives"
+          ]
+        },
+        {
+          "title": "BepiColombo splits into two orbiters at Mercury",
+          "keywords": [
+            "bepicolombo",
+            "mercury",
+            "mio"
+          ]
+        },
+        {
+          "title": "AlphaFold Kinome maps cell signalling",
+          "keywords": [
+            "alphafold",
+            "kinome",
+            "kinase"
+          ]
         }
       ]
     }

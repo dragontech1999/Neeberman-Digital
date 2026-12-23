@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-11",
+  "label": "Friday 11 December 2026",
+  "stories": [
+    {
+      "title": "Australian data breaches at Woolworths and Australia Post",
+      "short": "Data breaches",
+      "summary": "Millions of customer records were exposed at Woolworths and Australia Post.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "woolworths",
+        "breach",
+        "post"
+      ],
+      "sources": [
+        "ABC"
+      ]
+    },
+    {
+      "title": "Mid-year budget freezes NDIS plans for a year",
+      "short": "Budget update",
+      "summary": "The mid-year update freezes NDIS plans and prices from 1 July 2027.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "budget",
+        "ndis",
+        "chalmers"
+      ],
+      "sources": [
+        "ABC"
+      ]
+    },
+    {
+      "title": "Cyclone Kaani makes a rare Maldives landfall",
+      "short": "Cyclone Kaani",
+      "summary": "Cyclone Kaani hit the Maldives, the first direct cyclone there in nearly 150 years.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "cyclone",
+        "kaani",
+        "maldives"
+      ],
+      "sources": [
+        "AP"
+      ]
+    },
+    {
+      "title": "BepiColombo splits into two orbiters at Mercury",
+      "short": "Two at Mercury",
+      "summary": "Two orbiters separated at Mercury after travelling together for eight years.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "bepicolombo",
+        "mercury",
+        "mio"
+      ],
+      "sources": [
+        "ESA"
+      ]
+    },
+    {
+      "title": "AlphaFold Kinome maps cell signalling",
+      "short": "Cell signal map",
+      "summary": "A new AlphaFold model predicts which kinase tags which protein site.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "alphafold",
+        "kinome",
+        "kinase"
+      ],
+      "sources": [
+        "Nature"
+      ]
+    }
+  ],
+  "cover": {
+    "number": 0,
+    "file": "00-cover.jpg",
+    "alt": "Max and Friends cover for Friday 11 December 2026"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "01.jpg",
+      "alt": "A wave of data breaches hits Australian companies"
+    },
+    {
+      "number": 2,
+      "file": "02.jpg",
+      "alt": "What Woolworths and Australia Post said was exposed"
+    },
+    {
+      "number": 3,
+      "file": "03.jpg",
+      "alt": "Shops, post and online banking felt the breaches"
+    },
+    {
+      "number": 4,
+      "file": "04.jpg",
+      "alt": "What to do after a data breach"
+    },
+    {
+      "number": 5,
+      "file": "05.jpg",
+      "alt": "Data breaches chapter close"
+    },
+    {
+      "number": 6,
+      "file": "06.jpg",
+      "alt": "The mid-year budget updates the money plan"
+    },
+    {
+      "number": 7,
+      "file": "07.jpg",
+      "alt": "The NDIS freeze starts on 1 July 2027"
+    },
+    {
+      "number": 8,
+      "file": "08.jpg",
+      "alt": "Who feels a budget update"
+    },
+    {
+      "number": 9,
+      "file": "09.jpg",
+      "alt": "How to read a budget headline"
+    },
+    {
+      "number": 10,
+      "file": "10.jpg",
+      "alt": "Budget chapter close"
+    },
+    {
+      "number": 11,
+      "file": "11.jpg",
+      "alt": "Cyclone Kaani reaches the Maldives"
+    },
+    {
+      "number": 12,
+      "file": "12.jpg",
+      "alt": "What Friday reports said about Kaani"
+    },
+    {
+      "number": 13,
+      "file": "13.jpg",
+      "alt": "Why a rare storm is still serious"
+    },
+    {
+      "number": 14,
+      "file": "14.jpg",
+      "alt": "What to do when a storm is named"
+    },
+    {
+      "number": 15,
+      "file": "15.jpg",
+      "alt": "Cyclone chapter close"
+    },
+    {
+      "number": 16,
+      "file": "16.jpg",
+      "alt": "Two spacecraft now circle Mercury"
+    },
+    {
+      "number": 17,
+      "file": "17.jpg",
+      "alt": "Why two craft beat one at Mercury"
+    },
+    {
+      "number": 18,
+      "file": "18.jpg",
+      "alt": "The long trip and the quiet split"
+    },
+    {
+      "number": 19,
+      "file": "19.jpg",
+      "alt": "How to share a space story"
+    },
+    {
+      "number": 20,
+      "file": "20.jpg",
+      "alt": "Mercury chapter close"
+    },
+    {
+      "number": 21,
+      "file": "21.jpg",
+      "alt": "AlphaFold Kinome maps cell signals"
+    },
+    {
+      "number": 22,
+      "file": "22.jpg",
+      "alt": "The gap in the cell map"
+    },
+    {
+      "number": 23,
+      "file": "23.jpg",
+      "alt": "Why a cell map matters"
+    },
+    {
+      "number": 24,
+      "file": "24.jpg",
+      "alt": "How to read a science headline"
+    },
+    {
+      "number": 25,
+      "file": "25.jpg",
+      "alt": "Cell signals chapter close"
+    },
+    {
+      "number": 26,
+      "file": "26.jpg",
+      "alt": "The crew adds up the five Friday stories"
+    },
+    {
+      "number": 27,
+      "file": "27.jpg",
+      "alt": "The big picture from this Friday"
+    },
+    {
+      "number": 28,
+      "file": "28.jpg",
+      "alt": "A small weekend plan"
+    },
+    {
+      "number": 29,
+      "file": "29.jpg",
+      "alt": "Myths and facts from this Friday"
+    },
+    {
+      "number": 30,
+      "file": "30.jpg",
+      "alt": "Max and the crew say see you next scoop"
+    }
+  ]
+}
