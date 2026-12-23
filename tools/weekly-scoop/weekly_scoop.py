@@ -570,37 +570,61 @@ def update_reader(issue: dict) -> None:
         html_text,
         count=1,
     )
-    page_rows = [
-        f'  [{js_string("pages/" + issue["cover"]["file"])}, "Cover", {js_string(issue["cover"]["alt"])}]'
-    ]
-    for spec in issue["pages"]:
-        page_rows.append(
-            f'  [{js_string("pages/" + spec["file"])}, {js_string("Page " + str(spec["number"]))}, {js_string(spec["alt"])}]'
-        )
-    pages_js = "const pages = [\n" + ",\n".join(page_rows) + "\n];"
-    html_text = re.sub(r"const pages = \[.*?\];", pages_js, html_text, count=1, flags=re.S)
-    chapter_rows = ['  [0, "Cover"]']
-    for index, story in enumerate(issue["stories"]):
-        chapter_rows.append(f'  [{index * 5 + 1}, {js_string(story["short"])}]')
-    chapter_rows.append('  [26, "Friday close"]')
-    chapters_js = "const chapters = [\n" + ",\n".join(chapter_rows) + "\n];"
-    html_text = re.sub(r"const chapters = \[.*?\];", chapters_js, html_text, count=1, flags=re.S)
     SCOOP_INDEX.write_text(html_text, encoding="utf-8")
+    write_edition(issue, lede)
 
     home = SITE_INDEX.read_text(encoding="utf-8")
     home = DATE_RE.sub(issue["label"], home)
     SITE_INDEX.write_text(home, encoding="utf-8")
 
 
-def publish_files(staging: Path) -> None:
+def publish_files(staging: Path, issue: dict | None = None) -> None:
     pages = SCOOP / "pages"
     thumbs = SCOOP / "thumbs"
     pages.mkdir(exist_ok=True)
     thumbs.mkdir(exist_ok=True)
+    archive = None
+    if issue:
+        archive = SCOOP / "issues" / issue["date"]
+        (archive / "pages").mkdir(parents=True, exist_ok=True)
+        (archive / "thumbs").mkdir(parents=True, exist_ok=True)
     for name in ["00-cover.jpg", *[f"{number:02d}.jpg" for number in range(1, 31)]]:
         shutil.copy2(staging / name, pages / name)
         shutil.copy2(staging / "thumbs" / name, thumbs / name)
+        if archive:
+            shutil.copy2(staging / name, archive / "pages" / name)
+            shutil.copy2(staging / "thumbs" / name, archive / "thumbs" / name)
     shutil.copy2(staging / PDF_NAME, SCOOP / PDF_NAME)
+    if archive:
+        shutil.copy2(staging / PDF_NAME, archive / PDF_NAME)
+
+
+def write_edition(issue: dict, lede: str) -> None:
+    date = issue["date"]
+    pages = [[f"issues/{date}/pages/00-cover.jpg", "Cover", issue["cover"]["alt"]]]
+    for spec in issue["pages"]:
+        pages.append([f"issues/{date}/pages/{spec['file']}", f"Page {spec['number']}", spec["alt"]])
+    chapters = [[0, "Cover"]]
+    for index, story in enumerate(issue["stories"]):
+        chapters.append([index * 5 + 1, story["short"]])
+    chapters.append([26, "Friday close"])
+    meta = {
+        "id": date,
+        "label": issue["label"],
+        "short": issue["label"].replace("Friday ", ""),
+        "lede": lede,
+        "pdf": f"issues/{date}/{PDF_NAME}",
+        "pages": pages,
+        "chapters": chapters,
+    }
+    folder = SCOOP / "issues" / date
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    editions = []
+    for meta_path in sorted((SCOOP / "issues").glob("*/meta.json"), reverse=True):
+        editions.append(json.loads(meta_path.read_text(encoding="utf-8")))
+    catalog = {"latest": editions[0]["id"], "editions": editions}
+    (SCOOP / "editions.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
 
 
 def git(*args: str) -> None:
@@ -608,7 +632,7 @@ def git(*args: str) -> None:
 
 
 def publish_git(issue: dict) -> None:
-    git("add", "--", "index.html", "scoop", "tools/weekly-scoop/ledger.json", "tools/weekly-scoop/issues")
+    git("add", "--", "index.html", "scoop", "tools/weekly-scoop/ledger.json", "tools/weekly-scoop/issues", "tools/weekly-scoop/weekly_scoop.py")
     status = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, check=True, capture_output=True, text=True)
     if not status.stdout.strip():
         log("nothing new to commit")
@@ -679,7 +703,7 @@ def command_publish(day: date) -> None:
         raise SystemExit(f"missing drawings: {', '.join(missing)}")
     issue = json.loads((staging / "issue.json").read_text(encoding="utf-8"))
     make_thumbs_and_pdf(staging)
-    publish_files(staging)
+    publish_files(staging, issue)
     update_reader(issue)
     record(issue)
     publish_git(issue)

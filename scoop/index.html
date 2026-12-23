@@ -57,6 +57,16 @@
   .wrap { max-width: 920px; margin: 0 auto; padding: 22px 16px 64px; }
   .lede { margin: 0 0 18px; }
   .lede p { margin: 8px 0 0; color: var(--muted); }
+  .edition {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    margin: 0 0 14px;
+  }
+  .edition label { font-family: Bungee, sans-serif; font-size: 13px; }
+  .edition select {
+    font: 700 15px/1.2 "Space Grotesk", sans-serif;
+    border: 3px solid var(--ink); border-radius: 999px;
+    background: #fff; color: var(--ink); padding: 8px 12px; min-width: min(100%, 240px);
+  }
   .chapters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
   .chapters button, .controls button, .pdf {
     font: 700 14px/1 "Space Grotesk", sans-serif; cursor: pointer;
@@ -115,6 +125,10 @@
   </div>
 </header>
 <main class="wrap">
+  <div class="edition">
+    <label for="edition">Edition</label>
+    <select id="edition" aria-label="Choose a Weekly Scoop edition"></select>
+  </div>
   <div class="lede">
     <p class="issue" id="scoop-date" style="font-family:'Permanent Marker',cursive;font-size:20px;margin:0">Friday 11 December 2026</p>
     <p id="scoop-lede">A 30-page explainer from the Bush Café. This week: Data breaches, Budget update, Cyclone Kaani, Two at Mercury, Cell signal map. Real news, told simply. Health pages are public context, not a diagnosis.</p>
@@ -137,79 +151,38 @@
   <p style="max-width:920px;margin:20px auto;padding:0 16px">Page turning needs JavaScript. The full issue is in the PDF on this page.</p>
 </noscript>
 <script>
-const pages = [
-  ["pages/00-cover.jpg", "Cover", "Max and Friends cover for Friday 11 December 2026"],
-  ["pages/01.jpg", "Page 1", "A wave of data breaches hits Australian companies"],
-  ["pages/02.jpg", "Page 2", "What Woolworths and Australia Post said was exposed"],
-  ["pages/03.jpg", "Page 3", "Shops, post and online banking felt the breaches"],
-  ["pages/04.jpg", "Page 4", "What to do after a data breach"],
-  ["pages/05.jpg", "Page 5", "Data breaches chapter close"],
-  ["pages/06.jpg", "Page 6", "The mid-year budget updates the money plan"],
-  ["pages/07.jpg", "Page 7", "The NDIS freeze starts on 1 July 2027"],
-  ["pages/08.jpg", "Page 8", "Who feels a budget update"],
-  ["pages/09.jpg", "Page 9", "How to read a budget headline"],
-  ["pages/10.jpg", "Page 10", "Budget chapter close"],
-  ["pages/11.jpg", "Page 11", "Cyclone Kaani reaches the Maldives"],
-  ["pages/12.jpg", "Page 12", "What Friday reports said about Kaani"],
-  ["pages/13.jpg", "Page 13", "Why a rare storm is still serious"],
-  ["pages/14.jpg", "Page 14", "What to do when a storm is named"],
-  ["pages/15.jpg", "Page 15", "Cyclone chapter close"],
-  ["pages/16.jpg", "Page 16", "Two spacecraft now circle Mercury"],
-  ["pages/17.jpg", "Page 17", "Why two craft beat one at Mercury"],
-  ["pages/18.jpg", "Page 18", "The long trip and the quiet split"],
-  ["pages/19.jpg", "Page 19", "How to share a space story"],
-  ["pages/20.jpg", "Page 20", "Mercury chapter close"],
-  ["pages/21.jpg", "Page 21", "AlphaFold Kinome maps cell signals"],
-  ["pages/22.jpg", "Page 22", "The gap in the cell map"],
-  ["pages/23.jpg", "Page 23", "Why a cell map matters"],
-  ["pages/24.jpg", "Page 24", "How to read a science headline"],
-  ["pages/25.jpg", "Page 25", "Cell signals chapter close"],
-  ["pages/26.jpg", "Page 26", "The crew adds up the five Friday stories"],
-  ["pages/27.jpg", "Page 27", "The big picture from this Friday"],
-  ["pages/28.jpg", "Page 28", "A small weekend plan"],
-  ["pages/29.jpg", "Page 29", "Myths and facts from this Friday"],
-  ["pages/30.jpg", "Page 30", "Max and the crew say see you next scoop"]
-];
-const chapters = [
-  [0, "Cover"],
-  [1, "Data breaches"],
-  [6, "Budget update"],
-  [11, "Cyclone Kaani"],
-  [16, "Two at Mercury"],
-  [21, "Cell signal map"],
-  [26, "Friday close"]
-];
 const img = document.getElementById("page");
 const count = document.getElementById("count");
 const prev = document.getElementById("prev");
 const next = document.getElementById("next");
 const thumbs = document.getElementById("thumbs");
 const chapterBox = document.getElementById("chapters");
+const editionBox = document.getElementById("edition");
+const pdf = document.getElementById("scoop-pdf");
+let pages = [];
+let chapters = [];
+let editionId = "";
 let index = 0;
 
-chapters.forEach(([n, name]) => {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.textContent = name;
-  b.dataset.page = n;
-  b.addEventListener("click", () => show(n));
-  chapterBox.appendChild(b);
-});
-pages.forEach((p, n) => {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.innerHTML = `<img src="thumbs/${p[0].split("/").pop()}" alt="">`;
-  b.setAttribute("aria-label", p[1]);
-  b.addEventListener("click", () => show(n));
-  thumbs.appendChild(b);
-});
-
+function thumbSrc(pagePath) {
+  return pagePath.replace("/pages/", "/thumbs/");
+}
+function pageFromHash() {
+  const start = Number((location.hash || "").replace("#", ""));
+  return Number.isFinite(start) ? start : 0;
+}
+function editionFromUrl(catalog) {
+  const wanted = new URLSearchParams(location.search).get("edition");
+  if (wanted && catalog.editions.some(item => item.id === wanted)) return wanted;
+  return catalog.latest;
+}
 function preload(n) {
   if (n < 0 || n >= pages.length) return;
   const pic = new Image();
   pic.src = pages[n][0];
 }
 function show(n) {
+  if (!pages.length) return;
   index = Math.max(0, Math.min(pages.length - 1, n));
   const page = pages[index];
   img.src = page[0];
@@ -225,10 +198,39 @@ function show(n) {
   });
   const thumb = thumbs.children[index];
   document.querySelectorAll("#thumbs button").forEach((b, i) => b.setAttribute("aria-current", i === index));
-  thumbs.scrollTo({ left: thumb.offsetLeft - (thumbs.clientWidth - thumb.clientWidth) / 2, behavior: "smooth" });
-  history.replaceState(null, "", index === 0 ? location.pathname : "#" + index);
+  if (thumb) thumbs.scrollTo({ left: thumb.offsetLeft - (thumbs.clientWidth - thumb.clientWidth) / 2, behavior: "smooth" });
+  const query = editionId ? "?edition=" + encodeURIComponent(editionId) : "";
+  history.replaceState(null, "", location.pathname + query + (index === 0 ? "" : "#" + index));
   preload(index + 1);
   preload(index - 1);
+}
+function loadEdition(edition, page) {
+  editionId = edition.id;
+  pages = edition.pages;
+  chapters = edition.chapters;
+  editionBox.value = edition.id;
+  document.getElementById("scoop-date").textContent = edition.label;
+  document.getElementById("scoop-lede").textContent = edition.lede;
+  pdf.href = edition.pdf;
+  chapterBox.replaceChildren();
+  thumbs.replaceChildren();
+  chapters.forEach(([n, name]) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = name;
+    b.dataset.page = n;
+    b.addEventListener("click", () => show(n));
+    chapterBox.appendChild(b);
+  });
+  pages.forEach((p, n) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.innerHTML = `<img src="${thumbSrc(p[0])}" alt="">`;
+    b.setAttribute("aria-label", p[1]);
+    b.addEventListener("click", () => show(n));
+    thumbs.appendChild(b);
+  });
+  show(page);
 }
 prev.addEventListener("click", () => show(index - 1));
 next.addEventListener("click", () => show(index + 1));
@@ -246,8 +248,23 @@ img.addEventListener("touchend", e => {
   if (Math.abs(dx) > 40) show(index + (dx < 0 ? 1 : -1));
   touchX = null;
 }, { passive: true });
-const start = Number((location.hash || "").replace("#", ""));
-show(Number.isFinite(start) ? start : 0);
+
+fetch("editions.json").then(response => response.json()).then(catalog => {
+  catalog.editions.forEach(edition => {
+    const option = document.createElement("option");
+    option.value = edition.id;
+    option.textContent = edition.label;
+    editionBox.appendChild(option);
+  });
+  const chosen = catalog.editions.find(item => item.id === editionFromUrl(catalog));
+  editionBox.addEventListener("change", () => {
+    const nextEdition = catalog.editions.find(item => item.id === editionBox.value);
+    loadEdition(nextEdition, 0);
+  });
+  loadEdition(chosen, pageFromHash());
+}).catch(() => {
+  document.getElementById("scoop-lede").textContent = "The edition list did not load. The latest PDF is still on this page.";
+});
 </script>
 </body>
 </html>
