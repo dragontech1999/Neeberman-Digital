@@ -91,6 +91,58 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Friday 18 December 2026",
+      "stories": [
+        {
+          "title": "Woolworths stores open while online orders stay off",
+          "keywords": [
+            "woolworths",
+            "stores",
+            "while",
+            "online",
+            "orders"
+          ]
+        },
+        {
+          "title": "Unemployment fell to 4.8 per cent in November",
+          "keywords": [
+            "unemployment",
+            "november"
+          ]
+        },
+        {
+          "title": "European Commission fines TikTok over endless scrolling",
+          "keywords": [
+            "european",
+            "commission",
+            "fines",
+            "tiktok",
+            "endless",
+            "scrolling"
+          ]
+        },
+        {
+          "title": "Australian flag spaceflight funding deal falls through",
+          "keywords": [
+            "australian",
+            "spaceflight",
+            "funding",
+            "falls",
+            "through"
+          ]
+        },
+        {
+          "title": "Government will review how personal data is kept",
+          "keywords": [
+            "government",
+            "review",
+            "personal"
+          ]
+        }
+      ]
     }
   ]
 }

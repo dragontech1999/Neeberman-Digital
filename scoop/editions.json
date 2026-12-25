@@ -1,6 +1,200 @@
 {
-  "latest": "2026-12-11",
+  "latest": "2026-12-18",
   "editions": [
+    {
+      "id": "2026-12-18",
+      "label": "Friday 18 December 2026",
+      "short": "18 December 2026",
+      "lede": "A 30-page explainer from the Bush Caf\u00e9. This week: Shop shelves, Jobs picture, Scroll pause, Space bid, Data check. Real news, told simply. Health pages are public context, not a diagnosis.",
+      "pdf": "issues/2026-12-18/Max-and-Friends-The-Weekly-Scoop.pdf",
+      "pages": [
+        [
+          "issues/2026-12-18/pages/00-cover.jpg",
+          "Cover",
+          "Max and Friends cover for Friday 18 December 2026"
+        ],
+        [
+          "issues/2026-12-18/pages/01.jpg",
+          "Page 1",
+          "THIS FRIDAY AT THE BUSH CAF\u00c9"
+        ],
+        [
+          "issues/2026-12-18/pages/02.jpg",
+          "Page 2",
+          "THE CAREFUL PART"
+        ],
+        [
+          "issues/2026-12-18/pages/03.jpg",
+          "Page 3",
+          "WHO THIS TOUCHES"
+        ],
+        [
+          "issues/2026-12-18/pages/04.jpg",
+          "Page 4",
+          "WHAT WE CAN DO"
+        ],
+        [
+          "issues/2026-12-18/pages/05.jpg",
+          "Page 5",
+          "IN ONE PAGE"
+        ],
+        [
+          "issues/2026-12-18/pages/06.jpg",
+          "Page 6",
+          "THIS FRIDAY AT THE BUSH CAF\u00c9"
+        ],
+        [
+          "issues/2026-12-18/pages/07.jpg",
+          "Page 7",
+          "THE CAREFUL PART"
+        ],
+        [
+          "issues/2026-12-18/pages/08.jpg",
+          "Page 8",
+          "WHO THIS TOUCHES"
+        ],
+        [
+          "issues/2026-12-18/pages/09.jpg",
+          "Page 9",
+          "WHAT WE CAN DO"
+        ],
+        [
+          "issues/2026-12-18/pages/10.jpg",
+          "Page 10",
+          "IN ONE PAGE"
+        ],
+        [
+          "issues/2026-12-18/pages/11.jpg",
+          "Page 11",
+          "THIS FRIDAY AT THE BUSH CAF\u00c9"
+        ],
+        [
+          "issues/2026-12-18/pages/12.jpg",
+          "Page 12",
+          "THE CAREFUL PART"
+        ],
+        [
+          "issues/2026-12-18/pages/13.jpg",
+          "Page 13",
+          "WHO THIS TOUCHES"
+        ],
+        [
+          "issues/2026-12-18/pages/14.jpg",
+          "Page 14",
+          "WHAT WE CAN DO"
+        ],
+        [
+          "issues/2026-12-18/pages/15.jpg",
+          "Page 15",
+          "IN ONE PAGE"
+        ],
+        [
+          "issues/2026-12-18/pages/16.jpg",
+          "Page 16",
+          "THIS FRIDAY AT THE BUSH CAF\u00c9"
+        ],
+        [
+          "issues/2026-12-18/pages/17.jpg",
+          "Page 17",
+          "THE CAREFUL PART"
+        ],
+        [
+          "issues/2026-12-18/pages/18.jpg",
+          "Page 18",
+          "WHO THIS TOUCHES"
+        ],
+        [
+          "issues/2026-12-18/pages/19.jpg",
+          "Page 19",
+          "WHAT WE CAN DO"
+        ],
+        [
+          "issues/2026-12-18/pages/20.jpg",
+          "Page 20",
+          "IN ONE PAGE"
+        ],
+        [
+          "issues/2026-12-18/pages/21.jpg",
+          "Page 21",
+          "THIS FRIDAY AT THE BUSH CAF\u00c9"
+        ],
+        [
+          "issues/2026-12-18/pages/22.jpg",
+          "Page 22",
+          "THE CAREFUL PART"
+        ],
+        [
+          "issues/2026-12-18/pages/23.jpg",
+          "Page 23",
+          "WHO THIS TOUCHES"
+        ],
+        [
+          "issues/2026-12-18/pages/24.jpg",
+          "Page 24",
+          "WHAT WE CAN DO"
+        ],
+        [
+          "issues/2026-12-18/pages/25.jpg",
+          "Page 25",
+          "IN ONE PAGE"
+        ],
+        [
+          "issues/2026-12-18/pages/26.jpg",
+          "Page 26",
+          "SO WHAT DOES THIS FRIDAY ADD UP TO?"
+        ],
+        [
+          "issues/2026-12-18/pages/27.jpg",
+          "Page 27",
+          "THE BIG PICTURE"
+        ],
+        [
+          "issues/2026-12-18/pages/28.jpg",
+          "Page 28",
+          "A SMALL WEEKEND PLAN"
+        ],
+        [
+          "issues/2026-12-18/pages/29.jpg",
+          "Page 29",
+          "MYTHS AND FACTS FROM TODAY"
+        ],
+        [
+          "issues/2026-12-18/pages/30.jpg",
+          "Page 30",
+          "SEE YOU NEXT SCOOP"
+        ]
+      ],
+      "chapters": [
+        [
+          0,
+          "Cover"
+        ],
+        [
+          1,
+          "Shop shelves"
+        ],
+        [
+          6,
+          "Jobs picture"
+        ],
+        [
+          11,
+          "Scroll pause"
+        ],
+        [
+          16,
+          "Space bid"
+        ],
+        [
+          21,
+          "Data check"
+        ],
+        [
+          26,
+          "Friday close"
+        ]
+      ]
+    },
     {
       "id": "2026-12-11",
       "label": "Friday 11 December 2026",

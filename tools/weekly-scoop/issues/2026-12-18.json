@@ -1,0 +1,872 @@
+{
+  "date": "2026-12-18",
+  "label": "Friday 18 December 2026",
+  "stories": [
+    {
+      "title": "Woolworths stores open while online orders stay off",
+      "short": "Shop shelves",
+      "summary": "Woolworths stores stay open, while online orders pause until the new year.",
+      "mode": "update",
+      "prior": "Friday 11 December 2026",
+      "keywords": [
+        "woolworths",
+        "stores",
+        "while",
+        "online",
+        "orders"
+      ],
+      "sources": [
+        "Woolworths",
+        "ABC"
+      ]
+    },
+    {
+      "title": "Unemployment fell to 4.8 per cent in November",
+      "short": "Jobs picture",
+      "summary": "Unemployment fell to 4.8 per cent in November, with more part-time jobs.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "unemployment",
+        "november"
+      ],
+      "sources": [
+        "ABS"
+      ]
+    },
+    {
+      "title": "European Commission fines TikTok over endless scrolling",
+      "short": "Scroll pause",
+      "summary": "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "european",
+        "commission",
+        "fines",
+        "tiktok",
+        "endless",
+        "scrolling"
+      ],
+      "sources": [
+        "European Commission"
+      ]
+    },
+    {
+      "title": "Australian flag spaceflight funding deal falls through",
+      "short": "Space bid",
+      "summary": "Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "australian",
+        "spaceflight",
+        "funding",
+        "falls",
+        "through"
+      ],
+      "sources": [
+        "ABC"
+      ]
+    },
+    {
+      "title": "Government will review how personal data is kept",
+      "short": "Data check",
+      "summary": "Ministers will review how companies collect, store, and delete personal data.",
+      "mode": "new",
+      "prior": null,
+      "keywords": [
+        "government",
+        "review",
+        "personal"
+      ],
+      "sources": [
+        "Finance Minister"
+      ]
+    }
+  ],
+  "cover": {
+    "number": 0,
+    "file": "00-cover.jpg",
+    "alt": "Max and Friends cover for Friday 18 December 2026",
+    "prompt_extra": "Full-bleed comic COVER, no interior panels. Huge logo exactly \"Max & Friends\". Red ribbon exactly \"The Weekly Scoop\". Cream badge exactly \"Real news. Honest chats. Simple takeaways.\" Max is largest, winking, thumbs-up. The other seven crew members stand behind him on the deck. Five stacked headline cards, text exactly: SHOP SHELVES | JOBS PICTURE | SCROLL PAUSE | SPACE BID | DATA CHECK. Bottom banner exactly \"FRIDAY 18 DECEMBER 2026\". Starburst exactly \"THIS WEEK\"."
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "01.jpg",
+      "header": "THIS FRIDAY AT THE BUSH CAF\u00c9",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THIS IS STILL ON THE FRONT PAGE. WE COVERED THE BASICS ON FRIDAY 11 DECEMBER 2026."
+        },
+        {
+          "who": "Hoot",
+          "text": "HERE IS WHAT CHANGED, NOT THE WHOLE LESSON AGAIN. Woolworths stores stay open, while online orders pause until the new year."
+        },
+        {
+          "who": "Joey",
+          "text": "SAME RULE AS ALWAYS. CURIOSITY FIRST. PANIC NEVER."
+        }
+      ],
+      "takeaway": [
+        "Shop shelves.",
+        "Woolworths stores stay open, while online orders pause until the new year.",
+        "Check a trusted source.",
+        "Curious, not panicked."
+      ],
+      "extra": "TV screen text exactly: \"NEWS TODAY\" / \"SHOP SHELVES\" / \"Woolworths stores stay open, while online orders pause until the new year.\"",
+      "alt": "THIS FRIDAY AT THE BUSH CAF\u00c9"
+    },
+    {
+      "number": 2,
+      "file": "02.jpg",
+      "header": "THE CAREFUL PART",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SO WHAT SHOULD WE ACTUALLY REMEMBER?"
+        },
+        {
+          "who": "Hoot",
+          "text": "Woolworths stores stay open, while online orders pause until the new year."
+        },
+        {
+          "who": "Coco",
+          "text": "A HEADLINE IS THE START OF THE FACT, NOT THE WHOLE FACT."
+        }
+      ],
+      "takeaway": [
+        "Hold the careful sentence.",
+        "One report is not the whole story.",
+        "Ask what changed.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "THE CAREFUL PART"
+    },
+    {
+      "number": 3,
+      "file": "03.jpg",
+      "header": "WHO THIS TOUCHES",
+      "bubbles": [
+        {
+          "who": "Wally",
+          "text": "THIS REACHES ORDINARY DAYS, NOT JUST A STUDIO DESK."
+        },
+        {
+          "who": "Ruby",
+          "text": "IF IT SOUNDS HUGE, FIND A SECOND TRUSTED REPORT."
+        },
+        {
+          "who": "Bruno",
+          "text": "DO NOT PASS ON A RUMOUR JUST BECAUSE IT IS LOUD."
+        }
+      ],
+      "takeaway": [
+        "People feel this in daily life.",
+        "Look for a second trusted report.",
+        "Do not spread a rumour.",
+        "Be kind while you check."
+      ],
+      "extra": "",
+      "alt": "WHO THIS TOUCHES"
+    },
+    {
+      "number": 4,
+      "file": "04.jpg",
+      "header": "WHAT WE CAN DO",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "WE DO NOT NEED TO FIX THE WHOLE WORLD BEFORE LUNCH."
+        },
+        {
+          "who": "Hoot",
+          "text": "READ THE FACT. THEN DECIDE WHAT ONE SMALL THING IS YOURS."
+        },
+        {
+          "who": "Bandit",
+          "text": "A STRANGER'S SCARY LINK IS NOT THE UPDATE."
+        }
+      ],
+      "takeaway": [
+        "Read one trusted report.",
+        "Ignore surprise links.",
+        "Do one small useful thing.",
+        "Leave the rumour there."
+      ],
+      "extra": "",
+      "alt": "WHAT WE CAN DO"
+    },
+    {
+      "number": 5,
+      "file": "05.jpg",
+      "header": "IN ONE PAGE",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS SHOP SHELVES. HOLD THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "NEXT UP: JOBS PICTURE."
+        }
+      ],
+      "takeaway": [
+        "Shop shelves.",
+        "Woolworths stores stay open, while online orders pause until the new year.",
+        "Checked, not copied.",
+        "Next up: jobs picture."
+      ],
+      "extra": "",
+      "alt": "IN ONE PAGE"
+    },
+    {
+      "number": 6,
+      "file": "06.jpg",
+      "header": "THIS FRIDAY AT THE BUSH CAF\u00c9",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "BIG NEWS THIS WEEK. JOBS PICTURE."
+        },
+        {
+          "who": "Hoot",
+          "text": "Unemployment fell to 4.8 per cent in November, with more part-time jobs."
+        },
+        {
+          "who": "Joey",
+          "text": "SAME RULE AS ALWAYS. CURIOSITY FIRST. PANIC NEVER."
+        }
+      ],
+      "takeaway": [
+        "Jobs picture.",
+        "Unemployment fell to 4.8 per cent in November, with more part-time jobs.",
+        "Check a trusted source.",
+        "Curious, not panicked."
+      ],
+      "extra": "TV screen text exactly: \"NEWS TODAY\" / \"JOBS PICTURE\" / \"Unemployment fell to 4.8 per cent in November, with more part-time jobs.\"",
+      "alt": "THIS FRIDAY AT THE BUSH CAF\u00c9"
+    },
+    {
+      "number": 7,
+      "file": "07.jpg",
+      "header": "THE CAREFUL PART",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SO WHAT SHOULD WE ACTUALLY REMEMBER?"
+        },
+        {
+          "who": "Hoot",
+          "text": "Unemployment fell to 4.8 per cent in November, with more part-time jobs."
+        },
+        {
+          "who": "Coco",
+          "text": "A HEADLINE IS THE START OF THE FACT, NOT THE WHOLE FACT."
+        }
+      ],
+      "takeaway": [
+        "Hold the careful sentence.",
+        "One report is not the whole story.",
+        "Ask what changed.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "THE CAREFUL PART"
+    },
+    {
+      "number": 8,
+      "file": "08.jpg",
+      "header": "WHO THIS TOUCHES",
+      "bubbles": [
+        {
+          "who": "Wally",
+          "text": "THIS REACHES ORDINARY DAYS, NOT JUST A STUDIO DESK."
+        },
+        {
+          "who": "Ruby",
+          "text": "IF IT SOUNDS HUGE, FIND A SECOND TRUSTED REPORT."
+        },
+        {
+          "who": "Bruno",
+          "text": "DO NOT PASS ON A RUMOUR JUST BECAUSE IT IS LOUD."
+        }
+      ],
+      "takeaway": [
+        "People feel this in daily life.",
+        "Look for a second trusted report.",
+        "Do not spread a rumour.",
+        "Be kind while you check."
+      ],
+      "extra": "",
+      "alt": "WHO THIS TOUCHES"
+    },
+    {
+      "number": 9,
+      "file": "09.jpg",
+      "header": "WHAT WE CAN DO",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "WE DO NOT NEED TO FIX THE WHOLE WORLD BEFORE LUNCH."
+        },
+        {
+          "who": "Hoot",
+          "text": "READ THE FACT. THEN DECIDE WHAT ONE SMALL THING IS YOURS."
+        },
+        {
+          "who": "Bandit",
+          "text": "A STRANGER'S SCARY LINK IS NOT THE UPDATE."
+        }
+      ],
+      "takeaway": [
+        "Read one trusted report.",
+        "Ignore surprise links.",
+        "Do one small useful thing.",
+        "Leave the rumour there."
+      ],
+      "extra": "",
+      "alt": "WHAT WE CAN DO"
+    },
+    {
+      "number": 10,
+      "file": "10.jpg",
+      "header": "IN ONE PAGE",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS JOBS PICTURE. HOLD THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "NEXT UP: SCROLL PAUSE."
+        }
+      ],
+      "takeaway": [
+        "Jobs picture.",
+        "Unemployment fell to 4.8 per cent in November, with more part-time jobs.",
+        "Checked, not copied.",
+        "Next up: scroll pause."
+      ],
+      "extra": "",
+      "alt": "IN ONE PAGE"
+    },
+    {
+      "number": 11,
+      "file": "11.jpg",
+      "header": "THIS FRIDAY AT THE BUSH CAF\u00c9",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "BIG NEWS THIS WEEK. SCROLL PAUSE."
+        },
+        {
+          "who": "Hoot",
+          "text": "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal."
+        },
+        {
+          "who": "Joey",
+          "text": "SAME RULE AS ALWAYS. CURIOSITY FIRST. PANIC NEVER."
+        }
+      ],
+      "takeaway": [
+        "Scroll pause.",
+        "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal.",
+        "Check a trusted source.",
+        "Curious, not panicked."
+      ],
+      "extra": "TV screen text exactly: \"NEWS TODAY\" / \"SCROLL PAUSE\" / \"The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal.\"",
+      "alt": "THIS FRIDAY AT THE BUSH CAF\u00c9"
+    },
+    {
+      "number": 12,
+      "file": "12.jpg",
+      "header": "THE CAREFUL PART",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SO WHAT SHOULD WE ACTUALLY REMEMBER?"
+        },
+        {
+          "who": "Hoot",
+          "text": "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal."
+        },
+        {
+          "who": "Coco",
+          "text": "A HEADLINE IS THE START OF THE FACT, NOT THE WHOLE FACT."
+        }
+      ],
+      "takeaway": [
+        "Hold the careful sentence.",
+        "One report is not the whole story.",
+        "Ask what changed.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "THE CAREFUL PART"
+    },
+    {
+      "number": 13,
+      "file": "13.jpg",
+      "header": "WHO THIS TOUCHES",
+      "bubbles": [
+        {
+          "who": "Wally",
+          "text": "THIS REACHES ORDINARY DAYS, NOT JUST A STUDIO DESK."
+        },
+        {
+          "who": "Ruby",
+          "text": "IF IT SOUNDS HUGE, FIND A SECOND TRUSTED REPORT."
+        },
+        {
+          "who": "Bruno",
+          "text": "DO NOT PASS ON A RUMOUR JUST BECAUSE IT IS LOUD."
+        }
+      ],
+      "takeaway": [
+        "People feel this in daily life.",
+        "Look for a second trusted report.",
+        "Do not spread a rumour.",
+        "Be kind while you check."
+      ],
+      "extra": "",
+      "alt": "WHO THIS TOUCHES"
+    },
+    {
+      "number": 14,
+      "file": "14.jpg",
+      "header": "WHAT WE CAN DO",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "WE DO NOT NEED TO FIX THE WHOLE WORLD BEFORE LUNCH."
+        },
+        {
+          "who": "Hoot",
+          "text": "READ THE FACT. THEN DECIDE WHAT ONE SMALL THING IS YOURS."
+        },
+        {
+          "who": "Bandit",
+          "text": "A STRANGER'S SCARY LINK IS NOT THE UPDATE."
+        }
+      ],
+      "takeaway": [
+        "Read one trusted report.",
+        "Ignore surprise links.",
+        "Do one small useful thing.",
+        "Leave the rumour there."
+      ],
+      "extra": "",
+      "alt": "WHAT WE CAN DO"
+    },
+    {
+      "number": 15,
+      "file": "15.jpg",
+      "header": "IN ONE PAGE",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS SCROLL PAUSE. HOLD THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "NEXT UP: SPACE BID."
+        }
+      ],
+      "takeaway": [
+        "Scroll pause.",
+        "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal.",
+        "Checked, not copied.",
+        "Next up: space bid."
+      ],
+      "extra": "",
+      "alt": "IN ONE PAGE"
+    },
+    {
+      "number": 16,
+      "file": "16.jpg",
+      "header": "THIS FRIDAY AT THE BUSH CAF\u00c9",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "BIG NEWS THIS WEEK. SPACE BID."
+        },
+        {
+          "who": "Hoot",
+          "text": "Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission."
+        },
+        {
+          "who": "Joey",
+          "text": "SAME RULE AS ALWAYS. CURIOSITY FIRST. PANIC NEVER."
+        }
+      ],
+      "takeaway": [
+        "Space bid.",
+        "Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission.",
+        "Check a trusted source.",
+        "Curious, not panicked."
+      ],
+      "extra": "TV screen text exactly: \"NEWS TODAY\" / \"SPACE BID\" / \"Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission.\"",
+      "alt": "THIS FRIDAY AT THE BUSH CAF\u00c9"
+    },
+    {
+      "number": 17,
+      "file": "17.jpg",
+      "header": "THE CAREFUL PART",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SO WHAT SHOULD WE ACTUALLY REMEMBER?"
+        },
+        {
+          "who": "Hoot",
+          "text": "Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission."
+        },
+        {
+          "who": "Coco",
+          "text": "A HEADLINE IS THE START OF THE FACT, NOT THE WHOLE FACT."
+        }
+      ],
+      "takeaway": [
+        "Hold the careful sentence.",
+        "One report is not the whole story.",
+        "Ask what changed.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "THE CAREFUL PART"
+    },
+    {
+      "number": 18,
+      "file": "18.jpg",
+      "header": "WHO THIS TOUCHES",
+      "bubbles": [
+        {
+          "who": "Wally",
+          "text": "THIS REACHES ORDINARY DAYS, NOT JUST A STUDIO DESK."
+        },
+        {
+          "who": "Ruby",
+          "text": "IF IT SOUNDS HUGE, FIND A SECOND TRUSTED REPORT."
+        },
+        {
+          "who": "Bruno",
+          "text": "DO NOT PASS ON A RUMOUR JUST BECAUSE IT IS LOUD."
+        }
+      ],
+      "takeaway": [
+        "People feel this in daily life.",
+        "Look for a second trusted report.",
+        "Do not spread a rumour.",
+        "Be kind while you check."
+      ],
+      "extra": "",
+      "alt": "WHO THIS TOUCHES"
+    },
+    {
+      "number": 19,
+      "file": "19.jpg",
+      "header": "WHAT WE CAN DO",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "WE DO NOT NEED TO FIX THE WHOLE WORLD BEFORE LUNCH."
+        },
+        {
+          "who": "Hoot",
+          "text": "READ THE FACT. THEN DECIDE WHAT ONE SMALL THING IS YOURS."
+        },
+        {
+          "who": "Bandit",
+          "text": "A STRANGER'S SCARY LINK IS NOT THE UPDATE."
+        }
+      ],
+      "takeaway": [
+        "Read one trusted report.",
+        "Ignore surprise links.",
+        "Do one small useful thing.",
+        "Leave the rumour there."
+      ],
+      "extra": "",
+      "alt": "WHAT WE CAN DO"
+    },
+    {
+      "number": 20,
+      "file": "20.jpg",
+      "header": "IN ONE PAGE",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS SPACE BID. HOLD THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "NEXT UP: DATA CHECK."
+        }
+      ],
+      "takeaway": [
+        "Space bid.",
+        "Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission.",
+        "Checked, not copied.",
+        "Next up: data check."
+      ],
+      "extra": "",
+      "alt": "IN ONE PAGE"
+    },
+    {
+      "number": 21,
+      "file": "21.jpg",
+      "header": "THIS FRIDAY AT THE BUSH CAF\u00c9",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "BIG NEWS THIS WEEK. DATA CHECK."
+        },
+        {
+          "who": "Hoot",
+          "text": "Ministers will review how companies collect, store, and delete personal data."
+        },
+        {
+          "who": "Joey",
+          "text": "SAME RULE AS ALWAYS. CURIOSITY FIRST. PANIC NEVER."
+        }
+      ],
+      "takeaway": [
+        "Data check.",
+        "Ministers will review how companies collect, store, and delete personal data.",
+        "Check a trusted source.",
+        "Curious, not panicked."
+      ],
+      "extra": "TV screen text exactly: \"NEWS TODAY\" / \"DATA CHECK\" / \"Ministers will review how companies collect, store, and delete personal data.\"",
+      "alt": "THIS FRIDAY AT THE BUSH CAF\u00c9"
+    },
+    {
+      "number": 22,
+      "file": "22.jpg",
+      "header": "THE CAREFUL PART",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SO WHAT SHOULD WE ACTUALLY REMEMBER?"
+        },
+        {
+          "who": "Hoot",
+          "text": "Ministers will review how companies collect, store, and delete personal data."
+        },
+        {
+          "who": "Coco",
+          "text": "A HEADLINE IS THE START OF THE FACT, NOT THE WHOLE FACT."
+        }
+      ],
+      "takeaway": [
+        "Hold the careful sentence.",
+        "One report is not the whole story.",
+        "Ask what changed.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "THE CAREFUL PART"
+    },
+    {
+      "number": 23,
+      "file": "23.jpg",
+      "header": "WHO THIS TOUCHES",
+      "bubbles": [
+        {
+          "who": "Wally",
+          "text": "THIS REACHES ORDINARY DAYS, NOT JUST A STUDIO DESK."
+        },
+        {
+          "who": "Ruby",
+          "text": "IF IT SOUNDS HUGE, FIND A SECOND TRUSTED REPORT."
+        },
+        {
+          "who": "Bruno",
+          "text": "DO NOT PASS ON A RUMOUR JUST BECAUSE IT IS LOUD."
+        }
+      ],
+      "takeaway": [
+        "People feel this in daily life.",
+        "Look for a second trusted report.",
+        "Do not spread a rumour.",
+        "Be kind while you check."
+      ],
+      "extra": "",
+      "alt": "WHO THIS TOUCHES"
+    },
+    {
+      "number": 24,
+      "file": "24.jpg",
+      "header": "WHAT WE CAN DO",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "WE DO NOT NEED TO FIX THE WHOLE WORLD BEFORE LUNCH."
+        },
+        {
+          "who": "Hoot",
+          "text": "READ THE FACT. THEN DECIDE WHAT ONE SMALL THING IS YOURS."
+        },
+        {
+          "who": "Bandit",
+          "text": "A STRANGER'S SCARY LINK IS NOT THE UPDATE."
+        }
+      ],
+      "takeaway": [
+        "Read one trusted report.",
+        "Ignore surprise links.",
+        "Do one small useful thing.",
+        "Leave the rumour there."
+      ],
+      "extra": "",
+      "alt": "WHAT WE CAN DO"
+    },
+    {
+      "number": 25,
+      "file": "25.jpg",
+      "header": "IN ONE PAGE",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS DATA CHECK. HOLD THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "NEXT: WHAT THIS FRIDAY ADDS UP TO."
+        }
+      ],
+      "takeaway": [
+        "Data check.",
+        "Ministers will review how companies collect, store, and delete personal data.",
+        "Checked, not copied.",
+        "Next: what this friday adds up to."
+      ],
+      "extra": "",
+      "alt": "IN ONE PAGE"
+    },
+    {
+      "number": 26,
+      "file": "26.jpg",
+      "header": "SO WHAT DOES THIS FRIDAY ADD UP TO?",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "FIVE STORIES. ONE HABIT. SLOW DOWN AND CHECK THE FACT."
+        },
+        {
+          "who": "Hoot",
+          "text": "SHOP SHELVES IS ON THE TABLE TODAY."
+        },
+        {
+          "who": "Coco",
+          "text": "JOBS PICTURE IS ON THE TABLE TODAY."
+        },
+        {
+          "who": "Joey",
+          "text": "SCROLL PAUSE IS ON THE TABLE TODAY."
+        },
+        {
+          "who": "Ruby",
+          "text": "SPACE BID IS ON THE TABLE TODAY."
+        },
+        {
+          "who": "Wally",
+          "text": "DATA CHECK IS ON THE TABLE TODAY."
+        }
+      ],
+      "takeaway": [
+        "Hold the facts.",
+        "Skip the panic."
+      ],
+      "extra": "",
+      "alt": "SO WHAT DOES THIS FRIDAY ADD UP TO?"
+    },
+    {
+      "number": 27,
+      "file": "27.jpg",
+      "header": "THE BIG PICTURE",
+      "bubbles": [
+        {
+          "who": "Hoot",
+          "text": "DIFFERENT HEADLINES. THE SAME GOOD HABIT."
+        }
+      ],
+      "takeaway": [
+        "Care for the systems you share.",
+        "Check the fact before you share it.",
+        "Kind, and curious."
+      ],
+      "extra": "A wooden board titled exactly \"THE BIG PICTURE\" with these five rows: Shop shelves: Woolworths stores stay open, while online orders pause until the new year. | Jobs picture: Unemployment fell to 4.8 per cent in November, with more part-time jobs. | Scroll pause: The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal. | Space bid: Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission. | Data check: Ministers will review how companies collect, store, and delete personal data.",
+      "alt": "THE BIG PICTURE"
+    },
+    {
+      "number": 28,
+      "file": "28.jpg",
+      "header": "A SMALL WEEKEND PLAN",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "SMALL PLANS BEAT A NOISY WEEKEND."
+        },
+        {
+          "who": "Coco",
+          "text": "CHECK ONE TRUSTED SOURCE FOR THE STORY THAT STUCK WITH YOU."
+        },
+        {
+          "who": "Ruby",
+          "text": "MESSAGE ONE PERSON WHO MIGHT NEED A HAND."
+        }
+      ],
+      "takeaway": [
+        "Check one trusted report.",
+        "Ignore stranger links.",
+        "Look after your people.",
+        "Rest if you feel unwell."
+      ],
+      "extra": "",
+      "alt": "A SMALL WEEKEND PLAN"
+    },
+    {
+      "number": 29,
+      "file": "29.jpg",
+      "header": "MYTHS AND FACTS FROM TODAY",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "IF IT SOUNDS HUGE, CHECK WHICH HALF IS THE FACT."
+        }
+      ],
+      "takeaway": [
+        "The headline is not the whole story.",
+        "Woolworths stores stay open, while online orders pause until the new.",
+        "Unemployment fell to 4.8 per cent in November, with more part-time.",
+        "The EU fined TikTok 1.91 billion euros over endless scroll. TikTok."
+      ],
+      "extra": "Five myth/fact rows. Each myth is \"The headline is the whole story.\" Each fact is one of: Woolworths stores stay open, while online orders pause until the new year. | Unemployment fell to 4.8 per cent in November, with more part-time jobs. | The EU fined TikTok 1.91 billion euros over endless scroll. TikTok will appeal. | Funding talks stalled, so Katherine Bennell-Pegg will not fly the 2028 mission. | Ministers will review how companies collect, store, and delete personal data.",
+      "alt": "MYTHS AND FACTS FROM TODAY"
+    },
+    {
+      "number": 30,
+      "file": "30.jpg",
+      "header": "SEE YOU NEXT SCOOP",
+      "bubbles": [
+        {
+          "who": "Max",
+          "text": "THAT IS THE WEEK. SEE YOU NEXT FRIDAY."
+        }
+      ],
+      "takeaway": [
+        "Shop shelves",
+        "Jobs picture",
+        "Scroll pause",
+        "Space bid",
+        "Data check"
+      ],
+      "extra": "Full farewell splash, not a cramped grid. The whole crew waves. Logo exactly \"Max & Friends\". Ribbon exactly \"The Weekly Scoop\". Bottom strip exactly \"SEE YOU NEXT SCOOP.\" \"FRIDAY 18 DECEMBER 2026\" \"Real news. Honest chats. Simple takeaways.\" Exactly eight characters. Only one rabbit.",
+      "alt": "SEE YOU NEXT SCOOP"
+    }
+  ]
+}
