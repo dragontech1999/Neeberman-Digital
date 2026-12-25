@@ -505,6 +505,11 @@ def prompt_for(issue: dict, spec: dict) -> str:
             + " | ".join(f'"{line}"' for line in spec["takeaway"])
         )
         lines.append(f'Page number "{spec["number"]}" in the corner.')
+        lines.append(
+            "Layout: square multi-panel comic page like the reference interior page, "
+            "thick black borders, cream speech bubbles, Bush Café background. "
+            "Each named character appears at most once. No extra animals. No real human faces."
+        )
         body = " ".join(lines)
     return style_text() + "\n\nDRAW THIS PAGE.\n" + body
 

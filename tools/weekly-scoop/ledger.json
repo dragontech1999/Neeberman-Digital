@@ -143,6 +143,60 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "label": "Friday 25 December 2026",
+      "stories": [
+        {
+          "title": "Sydney has a cold wet Christmas with king tides",
+          "keywords": [
+            "sydney",
+            "christmas",
+            "tides"
+          ]
+        },
+        {
+          "title": "Qantas cancels Christmas Eve flights during pilot action",
+          "keywords": [
+            "qantas",
+            "cancels",
+            "christmas",
+            "eve",
+            "flights",
+            "during"
+          ]
+        },
+        {
+          "title": "Prime minister says shop as you normally would",
+          "keywords": [
+            "prime",
+            "minister",
+            "normally"
+          ]
+        },
+        {
+          "title": "ASIC pauses online registers over the holidays",
+          "keywords": [
+            "asic",
+            "pauses",
+            "online",
+            "registers",
+            "holidays"
+          ]
+        },
+        {
+          "title": "Katherine Bennell-Pegg answers the cancelled spaceflight",
+          "keywords": [
+            "katherine",
+            "bennell",
+            "pegg",
+            "answers",
+            "cancelled",
+            "spaceflight"
+          ]
+        }
+      ]
     }
   ]
 }
